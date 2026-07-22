@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+
+body{
+    margin:0;
+    overflow:hidden;
+}
+
+.gallery{
+    display:flex;
+    overflow-x:scroll;
+    scroll-snap-type:x mandatory;
+    width:100vw;
+    height:100vh;
+}
+
+.gallery img{
+    width:100vw;
+    height:100vh;
+    object-fit:contain;
+    flex-shrink:0;
+    scroll-snap-align:start;
+    background:black;
+}
+
+.gallery::-webkit-scrollbar{
+    display:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="gallery">
+    <img src="photo1.png">
+    <img src="photo2.png">
+    <img src="photo3.png">
+</div>
+
+</body>
+</html>
